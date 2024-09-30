@@ -6,7 +6,7 @@ import { WorkerEventName } from '../interfaces/worker.interfaces';
 import { MetadataAccessorService } from './metadata-accessor.service';
 
 /**
- * This service is responsible to scan all [Graphile worker decorators](./worker-hooks.decorators.ts) and register them.
+ * This service is responsible to scan all [Worker decorators](../decorators/worker.decorators.ts) and register them.
  *
  * Heavily inspired from [`BullExplorer`](https://github.com/nestjs/bull/blob/c230eab1dc26fb743a3428e61043167866b1e377/lib/bull.explorer.ts)
  */
